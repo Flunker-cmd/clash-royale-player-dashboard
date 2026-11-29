@@ -6,19 +6,19 @@
   "expLevel": 59,
   "trophies": 12509,
   "bestTrophies": 12795,
-  "wins": 4894,
+  "wins": 4895,
   "losses": 5468,
-  "battleCount": 10362,
+  "battleCount": 10363,
   "threeCrownWins": 1666,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": -3,
+  "currentWinLoseStreak": 1,
   "role": "coLeader",
-  "donations": 543,
+  "donations": 579,
   "donationsReceived": 648,
-  "totalDonations": 31164,
+  "totalDonations": 31200,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -56,7 +56,7 @@
       "name": "BattleWins",
       "level": 6,
       "maxLevel": 8,
-      "progress": 4894,
+      "progress": 4895,
       "target": 5000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/Hh18NG8LhvwZrcmtGR8rSKRezmhOxCilxqhroDLBnys.png"
@@ -66,7 +66,7 @@
       "name": "ClanWarWins",
       "level": 6,
       "maxLevel": 8,
-      "progress": 712,
+      "progress": 714,
       "target": 1000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/WgWS0A2vy4RHUYIFhvNu9AZPsQURS6XY5JySYfqPtAk.png"
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 31164,
+      "progress": 31200,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1188,7 +1188,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 31164,
+      "value": 31200,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1268,7 +1268,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 31164,
+      "value": 31200,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1530,7 +1530,7 @@
       "maxLevel": 11,
       "maxEvolutionLevel": 1,
       "rarity": "epic",
-      "count": 194,
+      "count": 197,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/VNabB1WKnYtYRSG7X_FZfnZjQDHTBs9A96OGMFmecrA.png",
@@ -1794,7 +1794,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 8065,
+      "count": 8203,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/lPOSw6H7YOHq2miSCrf7ZDL3ANjhJdPPDYOTujdNrVE.png",
@@ -3091,16 +3091,18 @@
     }
   ],
   "currentFavouriteCard": {
-    "name": "X-Bow",
-    "id": 27000008,
-    "maxLevel": 11,
-    "elixirCost": 6,
+    "name": "Mega Knight",
+    "id": 26000055,
+    "maxLevel": 8,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 7,
     "iconUrls": {
-      "medium": "https://api-assets.clashroyale.com/cards/300/zVQ9Hme1hlj9Dc6e1ORl9xWwglcSrP7ejow5mAhLUJc.png"
+      "medium": "https://api-assets.clashroyale.com/cards/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png"
     },
-    "rarity": "epic"
+    "rarity": "legendary"
   },
-  "starPoints": 294165,
+  "starPoints": 294201,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
