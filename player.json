@@ -4,21 +4,21 @@
   "collectionLevel": 1781,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12594,
+  "trophies": 12655,
   "bestTrophies": 12795,
-  "wins": 4927,
-  "losses": 5501,
-  "battleCount": 10428,
+  "wins": 4930,
+  "losses": 5502,
+  "battleCount": 10432,
   "threeCrownWins": 1670,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": -1,
+  "currentWinLoseStreak": 3,
   "role": "coLeader",
-  "donations": 0,
-  "donationsReceived": 40,
-  "totalDonations": 31943,
+  "donations": 62,
+  "donationsReceived": 80,
+  "totalDonations": 32005,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -56,7 +56,7 @@
       "name": "BattleWins",
       "level": 6,
       "maxLevel": 8,
-      "progress": 4927,
+      "progress": 4930,
       "target": 5000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/Hh18NG8LhvwZrcmtGR8rSKRezmhOxCilxqhroDLBnys.png"
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 31943,
+      "progress": 32005,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1198,7 +1198,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 31943,
+      "value": 32005,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1278,7 +1278,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 31943,
+      "value": 32005,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1303,7 +1303,7 @@
       "level": 10,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 1352,
+      "count": 1351,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/KdwXcoigS2Kg-cgA7BJJIANbUJG6SNgjetRQ-MegZ08.png"
@@ -1436,7 +1436,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 2,
       "rarity": "common",
-      "count": 8040,
+      "count": 8132,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/X_DQUye_OaS3QN6VC9CPw05Fit7wvSm3XegXIXKP--0.png",
@@ -1565,7 +1565,7 @@
       "level": 12,
       "maxLevel": 16,
       "rarity": "common",
-      "count": 6444,
+      "count": 6478,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/LPg7AGjGI3_xmi7gLLgGC50yKM1jJ2teWkZfoHJcIZo.png"
@@ -1603,7 +1603,7 @@
       "level": 11,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 824,
+      "count": 854,
       "elixirCost": 9,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/_J2GhbkX3vswaFk1wG-dopwiHyNc_YiPhwroiKF3Mek.png"
@@ -1804,7 +1804,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 8479,
+      "count": 9029,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/lPOSw6H7YOHq2miSCrf7ZDL3ANjhJdPPDYOTujdNrVE.png",
@@ -1909,7 +1909,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 3,
       "rarity": "rare",
-      "count": 918,
+      "count": 946,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/Axr4ox5_b7edmLsoHxBX3vmgijAIibuF6RImTbqLlXE.png",
@@ -2013,7 +2013,7 @@
       "level": 8,
       "maxLevel": 11,
       "rarity": "epic",
-      "count": 96,
+      "count": 101,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/mHVCet-1TkwWq-pxVIU2ZWY9_2z7Z7wtP25ArEUsP_g.png"
@@ -2069,7 +2069,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 2720,
+      "count": 2760,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/OiwnGrxFMNiHetYEerE-UZt0L_uYNzFY7qV_CA_OxR4.png",
@@ -2489,7 +2489,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 3,
       "rarity": "rare",
-      "count": 1469,
+      "count": 1468,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/Mej7vnv4H_3p_8qPs_N6_GKahy6HDr7pU7i9eTHS84U.png",
@@ -2689,7 +2689,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 2,
       "rarity": "common",
-      "count": 6504,
+      "count": 6554,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/NA6W8S1JBYBlOPwD3dNvJLFvVDKq-UuBs_J3i3ewLFI.png",
@@ -3115,7 +3115,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 299344,
+  "starPoints": 299406,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
