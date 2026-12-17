@@ -16,9 +16,9 @@
   "tournamentBattleCount": 39,
   "currentWinLoseStreak": 3,
   "role": "coLeader",
-  "donations": 326,
+  "donations": 334,
   "donationsReceived": 280,
-  "totalDonations": 32963,
+  "totalDonations": 32971,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 32963,
+      "progress": 32971,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 32963,
+      "value": 32971,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 32963,
+      "value": 32971,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -2062,7 +2062,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 2600,
+      "count": 2738,
       "elixirCost": 1,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png",
@@ -3125,7 +3125,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 301964,
+  "starPoints": 301972,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
