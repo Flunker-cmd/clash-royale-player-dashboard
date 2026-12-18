@@ -4,21 +4,21 @@
   "collectionLevel": 1787,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12721,
+  "trophies": 12751,
   "bestTrophies": 12795,
-  "wins": 4973,
-  "losses": 5540,
-  "battleCount": 10513,
-  "threeCrownWins": 1674,
+  "wins": 4977,
+  "losses": 5541,
+  "battleCount": 10518,
+  "threeCrownWins": 1675,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": 2,
+  "currentWinLoseStreak": -1,
   "role": "coLeader",
-  "donations": 472,
-  "donationsReceived": 400,
-  "totalDonations": 33109,
+  "donations": 512,
+  "donationsReceived": 440,
+  "totalDonations": 33149,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -56,7 +56,7 @@
       "name": "BattleWins",
       "level": 6,
       "maxLevel": 8,
-      "progress": 4973,
+      "progress": 4977,
       "target": 5000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/Hh18NG8LhvwZrcmtGR8rSKRezmhOxCilxqhroDLBnys.png"
@@ -66,7 +66,7 @@
       "name": "ClanWarWins",
       "level": 6,
       "maxLevel": 8,
-      "progress": 737,
+      "progress": 739,
       "target": 1000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/WgWS0A2vy4RHUYIFhvNu9AZPsQURS6XY5JySYfqPtAk.png"
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 33109,
+      "progress": 33149,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 33109,
+      "value": 33149,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 33109,
+      "value": 33149,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1352,7 +1352,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 1,
       "rarity": "rare",
-      "count": 1428,
+      "count": 1427,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/dyc50V2cplKi4H7pq1B3I36pl_sEH5DQrNHboS_dbbM.png",
@@ -1504,7 +1504,7 @@
       "level": 10,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 826,
+      "count": 825,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/XeQXcrUu59C52DslyZVwCnbi4yamID-WxfVZLShgZmE.png"
@@ -1732,7 +1732,7 @@
       "level": 3,
       "maxLevel": 8,
       "rarity": "legendary",
-      "count": 21,
+      "count": 23,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/QaJyerT7f7oMyZ3Fv1glKymtLSvx7YUXisAulxl7zRI.png"
@@ -1901,7 +1901,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 1,
       "rarity": "rare",
-      "count": 933,
+      "count": 936,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/BmpK3bqEAviflqHCdxxnfm-_l3pRPJw3qxHkwS55nCY.png",
@@ -2829,7 +2829,7 @@
       "level": 3,
       "maxLevel": 8,
       "rarity": "legendary",
-      "count": 41,
+      "count": 43,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/-iLlotr6GCFndL_1BSBqWBb6DnsHBhLerd5EblZDNfU.png"
@@ -3125,7 +3125,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 302110,
+  "starPoints": 302150,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
