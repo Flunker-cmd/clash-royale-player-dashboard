@@ -7,18 +7,18 @@
   "trophies": 12784,
   "bestTrophies": 12795,
   "wins": 4985,
-  "losses": 5548,
-  "battleCount": 10533,
+  "losses": 5551,
+  "battleCount": 10536,
   "threeCrownWins": 1677,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": 1,
+  "currentWinLoseStreak": -3,
   "role": "coLeader",
-  "donations": 744,
-  "donationsReceived": 600,
-  "totalDonations": 33381,
+  "donations": 760,
+  "donationsReceived": 640,
+  "totalDonations": 33397,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 33381,
+      "progress": 33397,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 33381,
+      "value": 33397,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 33381,
+      "value": 33397,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1480,7 +1480,7 @@
       "level": 12,
       "maxLevel": 16,
       "rarity": "common",
-      "count": 13083,
+      "count": 13075,
       "elixirCost": 1,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/16-BqusVvynIgYI8_Jci3LDC-r8AI_xaIYLgXqtlmS8.png"
@@ -1901,7 +1901,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 1,
       "rarity": "rare",
-      "count": 936,
+      "count": 940,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/BmpK3bqEAviflqHCdxxnfm-_l3pRPJw3qxHkwS55nCY.png",
@@ -2652,7 +2652,7 @@
       "maxLevel": 8,
       "maxEvolutionLevel": 2,
       "rarity": "legendary",
-      "count": 12,
+      "count": 14,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/RsFaHgB3w6vXsTjXdPr3x8l_GbV9TbOUCvIx07prbrQ.png",
@@ -3125,7 +3125,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 302382,
+  "starPoints": 302398,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
