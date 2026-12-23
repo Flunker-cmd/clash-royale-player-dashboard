@@ -4,21 +4,21 @@
   "collectionLevel": 1787,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12849,
+  "trophies": 12819,
   "bestTrophies": 12849,
   "wins": 4996,
-  "losses": 5560,
-  "battleCount": 10556,
+  "losses": 5561,
+  "battleCount": 10557,
   "threeCrownWins": 1680,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": 2,
+  "currentWinLoseStreak": -1,
   "role": "coLeader",
-  "donations": 244,
-  "donationsReceived": 280,
-  "totalDonations": 33641,
+  "donations": 252,
+  "donationsReceived": 283,
+  "totalDonations": 33649,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 33641,
+      "progress": 33649,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 33641,
+      "value": 33649,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 33641,
+      "value": 33649,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -3125,7 +3125,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 302642,
+  "starPoints": 302650,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
