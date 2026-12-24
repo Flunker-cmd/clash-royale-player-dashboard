@@ -4,21 +4,21 @@
   "collectionLevel": 1787,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12818,
+  "trophies": 12848,
   "bestTrophies": 12849,
-  "wins": 5002,
+  "wins": 5003,
   "losses": 5567,
-  "battleCount": 10569,
+  "battleCount": 10570,
   "threeCrownWins": 1680,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": 1,
+  "currentWinLoseStreak": 2,
   "role": "coLeader",
-  "donations": 360,
+  "donations": 378,
   "donationsReceived": 400,
-  "totalDonations": 33757,
+  "totalDonations": 33775,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -56,7 +56,7 @@
       "name": "BattleWins",
       "level": 7,
       "maxLevel": 8,
-      "progress": 5002,
+      "progress": 5003,
       "target": 10000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/ESFjdvjDaVO2KOaUfni9fe2DiHjvzKn-FuOeZRKeDEs.png"
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 33757,
+      "progress": 33775,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 33757,
+      "value": 33775,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 33757,
+      "value": 33775,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -3125,7 +3125,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 302758,
+  "starPoints": 302776,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
