@@ -4,21 +4,21 @@
   "collectionLevel": 1788,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12794,
+  "trophies": 12796,
   "bestTrophies": 12849,
-  "wins": 5005,
-  "losses": 5571,
-  "battleCount": 10576,
+  "wins": 5006,
+  "losses": 5574,
+  "battleCount": 10580,
   "threeCrownWins": 1681,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": 1,
+  "currentWinLoseStreak": -1,
   "role": "coLeader",
-  "donations": 436,
-  "donationsReceived": 456,
-  "totalDonations": 33833,
+  "donations": 494,
+  "donationsReceived": 480,
+  "totalDonations": 33891,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -56,7 +56,7 @@
       "name": "BattleWins",
       "level": 7,
       "maxLevel": 8,
-      "progress": 5005,
+      "progress": 5006,
       "target": 10000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/ESFjdvjDaVO2KOaUfni9fe2DiHjvzKn-FuOeZRKeDEs.png"
@@ -66,7 +66,7 @@
       "name": "ClanWarWins",
       "level": 6,
       "maxLevel": 8,
-      "progress": 742,
+      "progress": 743,
       "target": 1000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/WgWS0A2vy4RHUYIFhvNu9AZPsQURS6XY5JySYfqPtAk.png"
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 33833,
+      "progress": 33891,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 33833,
+      "value": 33891,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 33833,
+      "value": 33891,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1324,7 +1324,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 1,
       "rarity": "rare",
-      "count": 1481,
+      "count": 1480,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/vD24bBgK4rSq7wx5QEbuqChtPMRFviL_ep76GwQw1yA.png",
@@ -2076,7 +2076,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 3600,
+      "count": 3624,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/OiwnGrxFMNiHetYEerE-UZt0L_uYNzFY7qV_CA_OxR4.png",
@@ -2267,7 +2267,7 @@
       "level": 10,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 1810,
+      "count": 1809,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/puhMsZjCIqy21HW3hYxjrk_xt8NIPyFqjRy-BeLKZwo.png"
@@ -3019,12 +3019,13 @@
     {
       "name": "Electro Wizard",
       "id": 26000042,
-      "level": 5,
+      "level": 6,
+      "starLevel": 1,
       "evolutionLevel": 2,
       "maxLevel": 8,
       "maxEvolutionLevel": 2,
       "rarity": "legendary",
-      "count": 14,
+      "count": 2,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/RsFaHgB3w6vXsTjXdPr3x8l_GbV9TbOUCvIx07prbrQ.png",
@@ -3119,18 +3120,18 @@
     }
   ],
   "currentFavouriteCard": {
-    "name": "Mega Knight",
-    "id": 26000055,
-    "maxLevel": 8,
+    "name": "Witch",
+    "id": 26000007,
+    "maxLevel": 11,
     "maxEvolutionLevel": 1,
-    "elixirCost": 7,
+    "elixirCost": 5,
     "iconUrls": {
-      "medium": "https://api-assets.clashroyale.com/cards/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png",
-      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png"
+      "medium": "https://api-assets.clashroyale.com/cards/300/cfwk1vzehVyHC-uloEIH6NOI0hOdofCutR5PyhIgO6w.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/cfwk1vzehVyHC-uloEIH6NOI0hOdofCutR5PyhIgO6w.png"
     },
-    "rarity": "legendary"
+    "rarity": "epic"
   },
-  "starPoints": 299834,
+  "starPoints": 299892,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
