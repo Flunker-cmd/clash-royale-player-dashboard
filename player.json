@@ -16,9 +16,9 @@
   "tournamentBattleCount": 39,
   "currentWinLoseStreak": -1,
   "role": "coLeader",
-  "donations": 532,
+  "donations": 542,
   "donationsReceived": 520,
-  "totalDonations": 33929,
+  "totalDonations": 33939,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -36,7 +36,7 @@
       "name": "EmoteCollection",
       "level": 4,
       "maxLevel": 8,
-      "progress": 130,
+      "progress": 131,
       "target": 150,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/UmVFyz9HgRouVrRdWGTa2o4iEPLSR49NVEB1xDOyYDI.png"
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 33929,
+      "progress": 33939,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 33929,
+      "value": 33939,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 33929,
+      "value": 33939,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -3126,7 +3126,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 303530,
+  "starPoints": 303540,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
