@@ -1,24 +1,24 @@
 {
   "tag": "#URUQ09LVG",
   "name": "wisely",
-  "collectionLevel": 1808,
+  "collectionLevel": 1818,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12740,
+  "trophies": 12770,
   "bestTrophies": 12888,
-  "wins": 5017,
+  "wins": 5018,
   "losses": 5587,
-  "battleCount": 10604,
+  "battleCount": 10605,
   "threeCrownWins": 1685,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": -1,
+  "currentWinLoseStreak": 1,
   "role": "coLeader",
-  "donations": 58,
-  "donationsReceived": 120,
-  "totalDonations": 34127,
+  "donations": 66,
+  "donationsReceived": 160,
+  "totalDonations": 34135,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -46,7 +46,7 @@
       "name": "YearsPlayed",
       "level": 4,
       "maxLevel": 11,
-      "progress": 1577,
+      "progress": 1578,
       "target": 1825,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/DvW4PDPHJTEtm5zvENjX17xGuTvKAyqBr-QXP1jNEdI.png"
@@ -56,7 +56,7 @@
       "name": "BattleWins",
       "level": 7,
       "maxLevel": 8,
-      "progress": 5017,
+      "progress": 5018,
       "target": 10000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/ESFjdvjDaVO2KOaUfni9fe2DiHjvzKn-FuOeZRKeDEs.png"
@@ -86,7 +86,7 @@
       "name": "CollectionLevel",
       "level": 8,
       "maxLevel": 8,
-      "progress": 1808,
+      "progress": 1818,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vlnuFrtu6rT5pQSQjqjT6OW32K2gJmb8zYYG01UF1f4.png"
       }
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 34127,
+      "progress": 34135,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 34127,
+      "value": 34135,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 34127,
+      "value": 34135,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1366,7 +1366,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 8067,
+      "count": 8117,
       "elixirCost": 7,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/jcNyYGUiXXNz3kuz8NBkHNKNREQKraXlb_Ts7rhCIdM.png",
@@ -1581,11 +1581,11 @@
     {
       "name": "Royal Ghost",
       "id": 26000050,
-      "level": 2,
+      "level": 3,
       "maxLevel": 8,
       "maxEvolutionLevel": 1,
       "rarity": "legendary",
-      "count": 23,
+      "count": 19,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/3En2cz0ISQAaMTHY3hj3rTveFN2kJYq-H4VxvdJNvCM.png",
@@ -1662,11 +1662,11 @@
     {
       "name": "Goblin Drill",
       "id": 27000013,
-      "level": 4,
+      "level": 6,
       "maxLevel": 11,
       "maxEvolutionLevel": 1,
       "rarity": "epic",
-      "count": 224,
+      "count": 174,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/eN2TKUYbih-26yBi0xy5LVFOA0zDftgDqxxnVfdIg1o.png",
@@ -1691,7 +1691,7 @@
       "level": 3,
       "maxLevel": 8,
       "rarity": "legendary",
-      "count": 58,
+      "count": 59,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/NpCrXDEDBBJgNv9QrBAcJmmMFbS7pe3KCY8xJ5VB18A.png"
@@ -1811,7 +1811,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 11229,
+      "count": 11309,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/lPOSw6H7YOHq2miSCrf7ZDL3ANjhJdPPDYOTujdNrVE.png",
@@ -2062,7 +2062,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 2788,
+      "count": 3338,
       "elixirCost": 1,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png",
@@ -2098,10 +2098,10 @@
     {
       "name": "Golem",
       "id": 26000009,
-      "level": 5,
+      "level": 6,
       "maxLevel": 11,
       "rarity": "epic",
-      "count": 284,
+      "count": 254,
       "elixirCost": 8,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/npdmCnET7jmVjJvjJQkFnNSNnDxYHDBigbvIAloFMds.png"
@@ -2125,10 +2125,10 @@
     {
       "name": "Graveyard",
       "id": 28000010,
-      "level": 7,
+      "level": 8,
       "maxLevel": 8,
       "rarity": "legendary",
-      "count": 20,
+      "count": 0,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/Icp8BIyyfBTj1ncCJS7mb82SY7TPV-MAE-J2L2R48DI.png"
@@ -2157,7 +2157,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 2,
       "rarity": "rare",
-      "count": 294,
+      "count": 298,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/Fmltc4j3Ve9vO_xhHHPEO3PRP3SmU2oKp2zkZQHRZT4.png",
@@ -2198,7 +2198,7 @@
       "level": 12,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 390,
+      "count": 415,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/GSHY_wrooMMLET6bG_WJB8redtwx66c4i80ipi4gYOM.png"
@@ -2233,12 +2233,12 @@
     {
       "name": "Balloon",
       "id": 26000006,
-      "level": 10,
+      "level": 11,
       "starLevel": 1,
       "maxLevel": 11,
       "maxEvolutionLevel": 2,
       "rarity": "epic",
-      "count": 180,
+      "count": 0,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/qBipxLo-3hhCnPrApp2Nn3b2NgrSrvwzWytvREev0CY.png",
@@ -2302,11 +2302,11 @@
     {
       "name": "Lumberjack",
       "id": 26000035,
-      "level": 2,
+      "level": 3,
       "maxLevel": 8,
       "maxEvolutionLevel": 1,
       "rarity": "legendary",
-      "count": 17,
+      "count": 13,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/E6RWrnCuk13xMX5OE1EQtLEKTZQV6B78d00y8PlXt6Q.png",
@@ -2481,7 +2481,7 @@
       "starLevel": 1,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 519,
+      "count": 1400,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
@@ -2707,10 +2707,10 @@
     {
       "name": "Goblin Demolisher",
       "id": 26000095,
-      "level": 7,
+      "level": 9,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 1951,
+      "count": 1451,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/KVVOgdn40xasFLYuQv8Go_U_LCV7wSG9q9eE1H7f3Qk.png"
@@ -2794,7 +2794,7 @@
       "level": 7,
       "maxLevel": 11,
       "rarity": "epic",
-      "count": 96,
+      "count": 101,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/OQPfGgT5mHEUvPuKKt0plZT0PNtIjCqUgQ3Rm86dQ2k.png"
@@ -2926,10 +2926,10 @@
     {
       "name": "Minion Giant",
       "id": 26000107,
-      "level": 8,
+      "level": 9,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 361,
+      "count": 61,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/VRjL0yVLzrnoe-IBh2l2fDHDok0L-UoM9cG-X_8xbMk.png"
@@ -3138,7 +3138,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 306728,
+  "starPoints": 311136,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
@@ -3173,6 +3173,15 @@
         "rawName": "SeasonalArenas_202612_Arena1"
       },
       "trophies": 14000,
+      "bestTrophies": 0
+    },
+    "AutoChess_2027_Season_13": {
+      "arena": {
+        "id": 168000218,
+        "name": "Bronze I",
+        "rawName": "AutoChessArena1_2027_Season_13"
+      },
+      "trophies": 0,
       "bestTrophies": 0
     },
     "AutoChess_2026_Season_12": {
