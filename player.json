@@ -4,21 +4,21 @@
   "collectionLevel": 1818,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12768,
+  "trophies": 12828,
   "bestTrophies": 12888,
-  "wins": 5020,
+  "wins": 5022,
   "losses": 5589,
-  "battleCount": 10609,
+  "battleCount": 10611,
   "threeCrownWins": 1685,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": -2,
+  "currentWinLoseStreak": 2,
   "role": "coLeader",
-  "donations": 94,
-  "donationsReceived": 200,
-  "totalDonations": 34163,
+  "donations": 122,
+  "donationsReceived": 240,
+  "totalDonations": 34191,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -46,7 +46,7 @@
       "name": "YearsPlayed",
       "level": 4,
       "maxLevel": 11,
-      "progress": 1578,
+      "progress": 1579,
       "target": 1825,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/DvW4PDPHJTEtm5zvENjX17xGuTvKAyqBr-QXP1jNEdI.png"
@@ -56,7 +56,7 @@
       "name": "BattleWins",
       "level": 7,
       "maxLevel": 8,
-      "progress": 5020,
+      "progress": 5022,
       "target": 10000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/ESFjdvjDaVO2KOaUfni9fe2DiHjvzKn-FuOeZRKeDEs.png"
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 34163,
+      "progress": 34191,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 34163,
+      "value": 34191,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 34163,
+      "value": 34191,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1468,7 +1468,7 @@
       "level": 11,
       "maxLevel": 16,
       "rarity": "common",
-      "count": 11097,
+      "count": 11177,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/qPOtg9uONh47_NLxGhhFc_ww9PlZ6z3Ry507q1NZUXs.png"
@@ -1610,7 +1610,7 @@
       "level": 11,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 939,
+      "count": 964,
       "elixirCost": 9,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/_J2GhbkX3vswaFk1wG-dopwiHyNc_YiPhwroiKF3Mek.png"
@@ -1651,7 +1651,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 3,
       "rarity": "common",
-      "count": 5778,
+      "count": 5818,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/jAj1Q5rclXxU9kVImGqSJxa4wEMfEhvwNQ_4jiGUuqg.png",
@@ -1888,7 +1888,7 @@
       "level": 10,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 2345,
+      "count": 2352,
       "elixirCost": 6,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/Ie07nQNK9CjhKOa4-arFAewi4EroqaA-86Xo7r5tx94.png"
@@ -2034,7 +2034,7 @@
       "maxLevel": 11,
       "maxEvolutionLevel": 1,
       "rarity": "epic",
-      "count": 139,
+      "count": 144,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/fAOToOi1pRy7svN2xQS6mDkhQw2pj9m_17FauaNqyl4.png",
@@ -2185,7 +2185,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 11082,
+      "count": 11074,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/7MaJLa6hK9WN2_VIshuh5DIDfGwm0wEv98gXtAxLDPs.png",
@@ -2280,7 +2280,7 @@
       "maxLevel": 11,
       "maxEvolutionLevel": 1,
       "rarity": "epic",
-      "count": 179,
+      "count": 185,
       "elixirCost": 7,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/_uChZkNHAMq6tPb3v6A49xinOe3CnhjstOhG6OZbPYc.png",
@@ -2734,7 +2734,7 @@
       "level": 8,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 3435,
+      "count": 3434,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/vqTzGAjseQv9F5rf4tsFWeocvg0dyPw1j_nB1cmDZfI.png"
@@ -3138,7 +3138,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 311164,
+  "starPoints": 311192,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
@@ -3166,6 +3166,15 @@
       "trophies": 0,
       "bestTrophies": 0
     },
+    "seasonal-trophy-road-202701": {
+      "arena": {
+        "id": 168000216,
+        "name": "Seasonal Arena I",
+        "rawName": "SeasonalArenas_202701_Arena1"
+      },
+      "trophies": 14000,
+      "bestTrophies": 0
+    },
     "seasonal-trophy-road-202612": {
       "arena": {
         "id": 168000203,
@@ -3180,15 +3189,6 @@
         "id": 168000218,
         "name": "Bronze I",
         "rawName": "AutoChessArena1_2027_Season_13"
-      },
-      "trophies": 0,
-      "bestTrophies": 0
-    },
-    "AutoChess_2026_Season_12": {
-      "arena": {
-        "id": 168000205,
-        "name": "Bronze I",
-        "rawName": "AutoChessArena1_2026_Season_12"
       },
       "trophies": 0,
       "bestTrophies": 0
