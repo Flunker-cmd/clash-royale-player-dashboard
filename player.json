@@ -4,21 +4,21 @@
   "collectionLevel": 1818,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12830,
+  "trophies": 12768,
   "bestTrophies": 12888,
   "wins": 5020,
-  "losses": 5587,
-  "battleCount": 10607,
+  "losses": 5589,
+  "battleCount": 10609,
   "threeCrownWins": 1685,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": 3,
+  "currentWinLoseStreak": -2,
   "role": "coLeader",
-  "donations": 74,
+  "donations": 94,
   "donationsReceived": 200,
-  "totalDonations": 34143,
+  "totalDonations": 34163,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 34143,
+      "progress": 34163,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 34143,
+      "value": 34163,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 34143,
+      "value": 34163,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1352,7 +1352,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 1,
       "rarity": "rare",
-      "count": 1463,
+      "count": 1462,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/dyc50V2cplKi4H7pq1B3I36pl_sEH5DQrNHboS_dbbM.png",
@@ -1468,7 +1468,7 @@
       "level": 11,
       "maxLevel": 16,
       "rarity": "common",
-      "count": 10959,
+      "count": 11097,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/qPOtg9uONh47_NLxGhhFc_ww9PlZ6z3Ry507q1NZUXs.png"
@@ -3138,7 +3138,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 311144,
+  "starPoints": 311164,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
