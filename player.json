@@ -1,24 +1,24 @@
 {
   "tag": "#URUQ09LVG",
   "name": "wisely",
-  "collectionLevel": 1819,
+  "collectionLevel": 1824,
   "kingTowerLevel": 16,
   "expLevel": 59,
-  "trophies": 12972,
-  "bestTrophies": 12972,
-  "wins": 5033,
-  "losses": 5594,
-  "battleCount": 10627,
+  "trophies": 13004,
+  "bestTrophies": 13034,
+  "wins": 5035,
+  "losses": 5595,
+  "battleCount": 10630,
   "threeCrownWins": 1685,
   "challengeCardsWon": 3,
   "challengeMaxWins": 0,
   "tournamentCardsWon": 0,
   "tournamentBattleCount": 39,
-  "currentWinLoseStreak": 6,
+  "currentWinLoseStreak": -1,
   "role": "coLeader",
-  "donations": 306,
-  "donationsReceived": 440,
-  "totalDonations": 34375,
+  "donations": 342,
+  "donationsReceived": 480,
+  "totalDonations": 34411,
   "warDayWins": 0,
   "clanCardsCollected": 0,
   "clan": {
@@ -27,9 +27,9 @@
     "badgeId": 16000062
   },
   "arena": {
-    "id": 54000142,
-    "name": "Ultimate Clash Pit",
-    "rawName": "Arena_L16"
+    "id": 54000143,
+    "name": "Little Prince's Tavern",
+    "rawName": "Arena_L17"
   },
   "badges": [
     {
@@ -46,7 +46,7 @@
       "name": "YearsPlayed",
       "level": 4,
       "maxLevel": 11,
-      "progress": 1581,
+      "progress": 1582,
       "target": 1825,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/DvW4PDPHJTEtm5zvENjX17xGuTvKAyqBr-QXP1jNEdI.png"
@@ -56,7 +56,7 @@
       "name": "BattleWins",
       "level": 7,
       "maxLevel": 8,
-      "progress": 5033,
+      "progress": 5035,
       "target": 10000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/ESFjdvjDaVO2KOaUfni9fe2DiHjvzKn-FuOeZRKeDEs.png"
@@ -76,7 +76,7 @@
       "name": "BannerCollection",
       "level": 6,
       "maxLevel": 8,
-      "progress": 293,
+      "progress": 294,
       "target": 300,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/6o9UOH1z4y2kjsIXb498YWmxpSxaIa2xPnsj8nHYrL8.png"
@@ -86,7 +86,7 @@
       "name": "CollectionLevel",
       "level": 8,
       "maxLevel": 8,
-      "progress": 1819,
+      "progress": 1824,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vlnuFrtu6rT5pQSQjqjT6OW32K2gJmb8zYYG01UF1f4.png"
       }
@@ -203,7 +203,7 @@
       "name": "ClanDonations",
       "level": 6,
       "maxLevel": 8,
-      "progress": 34375,
+      "progress": 34411,
       "target": 50000,
       "iconUrls": {
         "large": "https://api-assets.clashroyale.com/playerbadges/512/vPTwqJDRx-UyJSQWddV6oUkkyl7Ymgi9w5jshyuTgpM.png"
@@ -1205,7 +1205,7 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 34375,
+      "value": 34411,
       "target": 2500,
       "info": "Donate 2500 cards",
       "completionInfo": null
@@ -1213,7 +1213,7 @@
     {
       "name": "Road to Glory",
       "stars": 3,
-      "value": 30,
+      "value": 31,
       "target": 6,
       "info": "Reach Arena 6",
       "completionInfo": null
@@ -1285,7 +1285,7 @@
     {
       "name": "Friend in Need II",
       "stars": 3,
-      "value": 34375,
+      "value": 34411,
       "target": 25000,
       "info": "Donate 25000 cards",
       "completionInfo": null
@@ -1443,7 +1443,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 2,
       "rarity": "common",
-      "count": 8248,
+      "count": 8798,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/X_DQUye_OaS3QN6VC9CPw05Fit7wvSm3XegXIXKP--0.png",
@@ -1651,7 +1651,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 3,
       "rarity": "common",
-      "count": 6565,
+      "count": 6605,
       "elixirCost": 3,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/jAj1Q5rclXxU9kVImGqSJxa4wEMfEhvwNQ_4jiGUuqg.png",
@@ -2171,7 +2171,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 7534,
+      "count": 7526,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/7dxh2-yCBy1x44GrBaL29vjqnEEeJXHEAlsi5g6D1eY.png",
@@ -2185,7 +2185,7 @@
       "maxLevel": 16,
       "maxEvolutionLevel": 1,
       "rarity": "common",
-      "count": 11066,
+      "count": 11608,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/7MaJLa6hK9WN2_VIshuh5DIDfGwm0wEv98gXtAxLDPs.png",
@@ -2280,7 +2280,7 @@
       "maxLevel": 11,
       "maxEvolutionLevel": 1,
       "rarity": "epic",
-      "count": 185,
+      "count": 199,
       "elixirCost": 7,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/_uChZkNHAMq6tPb3v6A49xinOe3CnhjstOhG6OZbPYc.png",
@@ -2383,10 +2383,11 @@
       "name": "Musketeer",
       "id": 26000014,
       "level": 11,
+      "evolutionLevel": 1,
       "maxLevel": 14,
       "maxEvolutionLevel": 3,
       "rarity": "rare",
-      "count": 882,
+      "count": 1262,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png",
@@ -2734,7 +2735,7 @@
       "level": 8,
       "maxLevel": 14,
       "rarity": "rare",
-      "count": 3431,
+      "count": 3430,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/vqTzGAjseQv9F5rf4tsFWeocvg0dyPw1j_nB1cmDZfI.png"
@@ -3138,7 +3139,7 @@
     },
     "rarity": "legendary"
   },
-  "starPoints": 311376,
+  "starPoints": 311412,
   "expPoints": 63225,
   "legacyTrophyRoadHighScore": 3250,
   "currentPathOfLegendSeasonResult": {
