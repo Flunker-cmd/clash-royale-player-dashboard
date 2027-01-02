@@ -1468,7 +1468,7 @@
       "level": 11,
       "maxLevel": 16,
       "rarity": "common",
-      "count": 11177,
+      "count": 11257,
       "elixirCost": 4,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/qPOtg9uONh47_NLxGhhFc_ww9PlZ6z3Ry507q1NZUXs.png"
@@ -1732,7 +1732,7 @@
       "level": 3,
       "maxLevel": 8,
       "rarity": "legendary",
-      "count": 23,
+      "count": 24,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/QaJyerT7f7oMyZ3Fv1glKymtLSvx7YUXisAulxl7zRI.png"
@@ -1916,7 +1916,7 @@
       "maxLevel": 14,
       "maxEvolutionLevel": 3,
       "rarity": "rare",
-      "count": 1006,
+      "count": 1026,
       "elixirCost": 5,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/Axr4ox5_b7edmLsoHxBX3vmgijAIibuF6RImTbqLlXE.png",
@@ -2794,7 +2794,7 @@
       "level": 7,
       "maxLevel": 11,
       "rarity": "epic",
-      "count": 101,
+      "count": 106,
       "elixirCost": 2,
       "iconUrls": {
         "medium": "https://api-assets.clashroyale.com/cards/300/OQPfGgT5mHEUvPuKKt0plZT0PNtIjCqUgQ3Rm86dQ2k.png"
